@@ -1,0 +1,61 @@
+@media only screen and (max-width: $movil-breakpoint) {
+    body {
+        border-top: 10px solid rgb(113, 17, 0);
+    }
+
+    //Features
+    .feature-item {
+        width: 80%;
+        margin: 0 auto;
+        float: none;
+    }
+
+    // Features
+    .feature-item {
+        width: 80%;
+        margin: 0 10%;
+    }
+
+    //Inspiration 
+
+    #inspiration-header {
+        margin-bottom: 20px;
+    }
+
+    .inspiration-gallery {
+        img {
+            width: 100%;
+            margin: 0 !important;
+        }
+    }
+
+    //More Information
+    .more-info-image {
+        width: 100%;
+    }
+
+    //Section content
+    .section-content-gallery>div {
+        width: 100%;
+        float: none;
+        margin-left: auto !important;
+        margin-right: auto;
+    }
+}
+
+// Footer
+
+// Footer
+.footer-right {
+    img {
+        width: 100%;
+
+        &:first-child {
+            margin-right: 0;
+        }
+
+        &:last-child {
+            margin-left: 0;
+        }
+    }
+}

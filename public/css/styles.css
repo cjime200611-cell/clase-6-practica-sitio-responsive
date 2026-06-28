@@ -375,11 +375,13 @@ p.small {
 .container {
   max-width: 1200px;
   margin: 0 auto;
+  padding: 0 15px;
 }
 
 .container-small {
   max-width: 500px;
   margin: 0 auto;
+  padding: 0 15px;
 }
 
 .clearfix::after {
@@ -437,6 +439,10 @@ p.small {
   /* float: left; */
   position: absolute;
   left: 0;
+}
+
+#menu-link {
+  display: none;
 }
 
 /* New collection */
@@ -499,6 +505,7 @@ p.small {
   float: left;
   margin-top: 265px;
   margin-right: 5%;
+  text-align: center;
 }
 .more-info-content p {
   margin-bottom: 35px;
@@ -600,6 +607,132 @@ input[type=submit] {
 }
 .footer-right img + img {
   margin-left: 1.6%;
+}
+
+@media only screen and (max-width: 1023px) {
+  body {
+    border-top: 10px solid tomato;
+  }
+  #nav {
+    display: none;
+  }
+  #menu-link {
+    display: block;
+    float: right;
+  }
+  .feature-item {
+    width: 40%;
+    margin: 0 30%;
+  }
+  .feature-item-img {
+    width: 25%;
+  }
+  .feature-item-img img {
+    max-width: 70px;
+    width: 100%;
+  }
+  .feature-item-content {
+    width: 70%;
+  }
+  .feature-item-content {
+    margin-left: 5%;
+  }
+  .feature-item + .feature-item {
+    margin-top: 20px;
+  }
+  .inspiration-gallery img + img {
+    margin-left: 0;
+  }
+  .inspiration-gallery img {
+    width: 50%;
+    margin: 0 25% !important;
+  }
+  .more-info-content {
+    width: 45%;
+    margin: 0 0 0 40px;
+    text-align: center;
+  }
+  .more-info-image {
+    width: 50%;
+    float: none;
+    margin: 0 auto;
+  }
+  .section-content-gallery div + div {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+  .section-content-gallery > div {
+    width: 50%;
+    float: none;
+    margin-left: auto !important;
+    margin-right: auto;
+  }
+  .section-content-header {
+    margin-bottom: 44px;
+  }
+  .footer-left {
+    width: 100%;
+    float: none;
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .footer-right {
+    width: 100%;
+    margin-left: 0%;
+    float: none;
+  }
+  .footer-right img {
+    width: 49%;
+    margin-bottom: 2%;
+  }
+  .footer-right img + img {
+    margin-left: 0%;
+  }
+  .footer-right img:first-child {
+    margin-right: 2%;
+  }
+  .footer-right img:first-child {
+    margin-left: 2%;
+  }
+}
+@media only screen and (max-width: 767px) {
+  body {
+    border-top: 10px solid rgb(113, 17, 0);
+  }
+  .feature-item {
+    width: 80%;
+    margin: 0 auto;
+    float: none;
+  }
+  .feature-item {
+    width: 80%;
+    margin: 0 10%;
+  }
+  #inspiration-header {
+    margin-bottom: 20px;
+  }
+  .inspiration-gallery img {
+    width: 100%;
+    margin: 0 !important;
+  }
+  .more-info-image {
+    width: 100%;
+  }
+  .section-content-gallery > div {
+    width: 100%;
+    float: none;
+    margin-left: auto !important;
+    margin-right: auto;
+  }
+}
+.footer-right img {
+  width: 100%;
+}
+.footer-right img:first-child {
+  margin-right: 0;
+}
+.footer-right img:last-child {
+  margin-left: 0;
 }
 
 /*# sourceMappingURL=styles.css.map */
